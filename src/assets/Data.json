@@ -1,0 +1,53 @@
+
+{
+  "destinations": [
+    {
+      "id": "1",
+      "name": "Kerala",
+      "location": "Kerala, India",
+      "description": "Explore beautiful backwaters, green landscapes and peaceful hill stations.",
+      "price": 5000,
+      "image": "https://hblimg.mmtcdn.com/content/hubble/img/kerala_landscape/mmt/activities/m_Kerala_Dec2022_8_l_402_715.jpg?im=Resize=(412,412)"
+    },
+    {
+      "id": "2",
+      "name": "Goa",
+      "location": "Goa, India",
+      "description": "Enjoy beautiful beaches, sunsets and exciting nightlife.",
+      "price": 8000,
+      "image": "https://assets.serenity.co.uk/58000-58999/58779/1296x864.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Manali",
+      "location": "Himachal Pradesh, India",
+      "description": "Experience snow-covered mountains, valleys and adventurous activities.",
+      "price": 10000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRR6G120yMqhqYbtOrZTXo7vlD9QlUy7OObAiW9uWL4g&s=10"
+    },
+    {
+      "id": "4",
+      "name": "Dubai",
+      "location": "United Arab Emirates",
+      "description": "Discover luxury shopping, iconic skyscrapers and desert adventures.",
+      "price": 35000,
+      "image": "https://media.istockphoto.com/id/1097789900/photo/aerial-view-of-dubai-palm-jumeirah-island-united-arab-emirates.jpg?s=612x612&w=0&k=20&c=a54NL3aG_WcbHLSyw6UvSyRDzZC3s-mT6slVN-ONJ0I="
+    },
+    {
+      "id": "5",
+      "name": "Switzerland",
+      "location": "Europe",
+      "description": "Explore stunning Alps, beautiful lakes and charming villages.",
+      "price": 75000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPQWAyDiiNAY0kGKh0NuG8ecd_h2eCBwfTbylS5sXs2UJAr4N0Mg5MgXY&s=10"
+    },
+    {
+      "id": "6",
+      "name": "Bali",
+      "location": "Indonesia",
+      "description": "Enjoy tropical beaches, beautiful temples and lush green landscapes.",
+      "price": 45000,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1lFjij7JmJVjwU7qeiwKkEfxwpOAU1TtzCcH6cmkCZplrdyOfpB-czGc&s=10"
+    }
+  ]
+}
