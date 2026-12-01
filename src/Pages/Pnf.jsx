@@ -41,7 +41,7 @@ function Pnf() {
           </Link>
 
           <Link
-            to="/destinations"
+            to="/Destination"
             className="btn btn-outline-primary btn-lg rounded-pill px-4"
           >
             Explore Destinations
